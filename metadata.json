@@ -1,0 +1,5 @@
+{
+  "name": "SPORTSBOOK",
+  "description": "المشكلة: الرياضيون يتدربون بشكل خاطئ مما يسبب إصابات.\n\nالحل: تطبيقك (اعرض صوراً للشاشات التي صممناها).\n\nالتقنية: اشرح أنك تستخدم AI و APIs ومصادر علمية (هذا يبهرهم).\n\nنموذج الربح: كيف ستكسب المال؟ (اشتراكات شهرية؟ إعلانات لمعدات رياضية؟).\n\nالفريق: أنت (المطور والمؤسس). كونك \"مبرمجاً\" يعطي ثقة هائلة لأنك لا تحتاج لتوظيف شركة برمجة مكلفة.\n\nProblem: Athletes are training incorrectly, causing injuries.\n\nSolution: Your app (show screenshots of the screens we designed).\n\nTechnology: Explain that you use AI, APIs, and scientific resources (this will impress them).\n\nMonetization Model: How will you make money? (Explain)",
+  "requestFramePermissions": []
+}
